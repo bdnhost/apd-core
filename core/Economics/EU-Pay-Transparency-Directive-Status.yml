@@ -1,0 +1,41 @@
+---
+title: EU Pay Transparency Directive Status by Member State
+homepage: https://salarylens.app/open-data
+category: Economics
+description: >-
+  Transposition status of the EU Pay Transparency Directive (Directive (EU)
+  2023/970) in all 27 member states: in force, partly in force, draft, not yet
+  transposed or paused, with the national law, the date it applies from,
+  national thresholds that differ from the Directive, and a short note per
+  country. Compiled from EUR-Lex national transposition measures (re-checked
+  weekly), national gazettes and public reporting. JSON (CORS enabled) and CSV
+  under CC BY 4.0, with a human-readable page for each country.
+version: 1.0
+keywords: >-
+  eu pay transparency, directive 2023/970, gender pay gap, transposition,
+  employment law, HR compliance, EU-27, open data
+temporal: 2026 onward (updated weekly)
+spatial: European Union (EU-27)
+access_level: public
+copyrights: SalaryLens, CC BY 4.0
+accrual_periodicity: weekly
+specification:
+data_quality: true
+data_dictionary: https://salarylens.app/open-data
+language: en
+license: https://creativecommons.org/licenses/by/4.0/
+publisher:
+  - name: SalaryLens
+    web: https://salarylens.app/
+organization:
+  - name: SalaryLens
+    web: https://salarylens.app/
+issued_time: 2026.12
+sources:
+  - name: JSON
+    access_url: https://salarylens.app/open-data/eu-pay-transparency-status.json
+  - name: CSV
+    access_url: https://salarylens.app/open-data/eu-pay-transparency-status.csv
+references:
+  - title: Country tracker and map
+    reference: https://salarylens.app/pay-transparency-by-country
